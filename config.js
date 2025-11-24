@@ -1,17 +1,17 @@
 window.config = {
   "property": {
-    "streetAddress": "114 Smith Road ",
-    "city": "Kemptville",
-    "cityStateZip": "Kemptville, Ontario  K0G 1T0",
-    "heroSubtitle": "Prepare to be transformed by this stunning Detached that represents the pinnacle of residential design. With 4 carefully curated bedrooms, 4 luxurious bathrooms, and an expansive 2200 sq ft floor plan, this home is more than just a living space – it's a lifestyle statement. Every inch has been thoughtfully crafted to provide an exceptional living experience that balances aesthetic appeal with practical functionality, creating a harmonious environment that adapts to your most discerning needs.",
-    "backgroundImageUrl": "https://salesgenius.s3.ca-central-1.amazonaws.com/uploads/1763578619337-24-web-or-mls-20.jpg"
+    "streetAddress": "1303 Hilly Lane ",
+    "city": "North Grenville ",
+    "cityStateZip": "North Grenville , Ontario  K0G1J0",
+    "heroSubtitle": "Experience the epitome of modern living in this extraordinary 3-bedroom, 1-bathroom Detached. Spanning an impressive 1000 sq ft, this meticulously crafted home offers a perfect blend of style, comfort, and functionality. Every corner has been designed with precision, creating a space that not only meets but exceeds the expectations of discerning homeowners. Discover a residence that seamlessly combines sophisticated design with practical living, where every detail tells a story of quality and thoughtful construction.",
+    "backgroundImageUrl": "https://salesgenius.s3.ca-central-1.amazonaws.com/uploads/1763668946758-2-web-or-mls-41-web-or-mls-DSC03214_twilight_b2d61d7d-2ff0-4235-bd83-f1afffaf80b1.jpg"
   },
   "realtor": {
-    "fullName": "Nicole Garrett",
+    "fullName": "Christine Smith",
     "title": "REALTOR®",
-    "email": "nicole@driscollpeca.com",
-    "phone": "613-258-2222",
-    "photoUrl": "https://salesgenius.s3.ca-central-1.amazonaws.com/uploads/upload-1487654.jpg",
+    "phone": "null",
+    "email": "christine@driscollpeca.com",
+    "photoUrl": "https://salesgenius.s3.ca-central-1.amazonaws.com/uploads/upload-522395869_18512258038048642_5362730613341176316_n.jpg",
     "bio": "With years of real estate service under our belt, we can assure you that you are in good hands with our team. We are committed to listening to our clients, focusing on their needs and using keen negotiating skills to ensure a successful transaction for both buyers and sellers. With deep local knowledge and a true passion for real estate, we're committed to helping you find the perfect place to call home. Let's make your next move an exciting and rewarding one — we can't wait to work with you!",
     "social": {
       "facebook": "https://www.facebook.com/driscollpecateam",
@@ -30,43 +30,33 @@ window.config = {
             {
                   "icon": "fas fa-home",
                   "text": "Full Property Listing",
-                  "url": "https://www.realtor.ca/real-estate/29099863/114-smith-road-north-grenville-803-north-grenville-twp-kemptville-south"
-            },
-            {
-                  "icon": "fas fa-vr-cardboard",
-                  "text": "3D Virtual Tour",
-                  "url": "https://youtube.com/shorts/uwuZc_yULGI"
+                  "url": "https://www.realtor.ca/real-estate/29049666/1303-hilly-lane-north-grenville-802-north-grenville-twp-kemptville-east"
             },
             {
                   "icon": "fas fa-video",
                   "text": "Video Tour",
-                  "url": "https://youtube.com/shorts/uwuZc_yULGI"
-            },
-            {
-                  "icon": "fas fa-file-pdf",
-                  "text": "Feature Website ",
-                  "url": "https://sites.ground2airmedia.com/sites/xabmljb/unbranded"
+                  "url": "https://youtube.com/shorts/0UWJA00W5bo?feature=share"
             }
       ]
   },
   "meta": {
-    "pageTitlePrefix": "🏡 Nicole Garrett Open House",
+    "pageTitlePrefix": "🏡 Christine Smith Open House",
     "navBrandLogoText": "OPEN HOUSE",
     "privacyPolicyLink": "https://driscollpeca.com/privacy.html"
   },
   "settings": {
-    "primaryColor": "#00224a",
+   "primaryColor": "#00224a",
     "secondaryColor": "#05C3F9",
     "accentColor": "#05C3F9",
-    "neutralColor": "",
+    "neutralColor": "null",
     "adminWebhookUrl": "https://n8n.salesgenius.co/webhook/openhouseupdate",
     "visitorWebhookUrl": "https://n8n.salesgenius.co/webhook/openhouse",
     "confettiColors": [
-      "#A78BFA",
-      "#C4B5FD",
-      "#E9D5FF",
-      "#8B5CF6",
-      "#7C3AED"
+      "#6187a7",
+      "#f0e9d6",
+      "#ffffff",
+      "#83a363",
+      "#d9ac68"
     ]
   },
   "modalQuestions": [
@@ -108,11 +98,11 @@ window.config = {
     }
   ],
   "deploymentInfo": {
-    "repoId": "1100037723",
-    "repoName": "Open-House-138",
-    "tag": "Open House 114 Smith Road ",
+    "repoId": "1103247504",
+    "repoName": "Open-House-90",
+    "crmLeadParsingEmail": "deb.driscoll@followupboss.me",
+    "tag": "Open House 1303 Hilly Lane ",
     "netlifyUrl": "https://services.leadconnectorhq.com/hooks/KxSrsX5ZH2ZttFjyt9hW/webhook-trigger/723v7Nh8JC60wCn3aRmV",
-    "crmLeadParsingEmail": "",
-    "sgApiKey": ""
+    "sgApiKey": "api_366cccd01fda9ae56cc374e617ca8fc0"
   }
 };
